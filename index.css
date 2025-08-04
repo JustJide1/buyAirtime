@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: antiquewhite;
+}
+
+main {
+  margin: 0 auto;
+  width: 60%;
+  /* background-color: darkolivegreen; */
+  /* background-color: aqua; */
+}
+
+h1 {
+  text-align: center;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 100%;
+  height: 100%;
+}
+
+.logo button {
+  width: 20%;
+  /* padding: 10px; */
+}
+
+.balance {
+  margin-left: 80px;
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.amount {
+  width: 100%;
+  /* background: brown; */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+.amount button:hover {
+  background-color: grey;
+  cursor: pointer;
+}
+
+.amount button {
+  width: 25%;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  background-color: rgb(54, 53, 53);
+}
+
+.cardArea {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.cardArea input {
+  width: 48%;
+  border: none;
+  border-radius: 5px;
+  color: #000;
+  background-color: rgb(238, 238, 238);
+  padding: 5px;
+}
+
+.classBtn {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.loadedCards {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.loadedCards button {
+  padding: 6px;
+  border: black;
+  border-radius: 4px;
+  background-color: #000;
+  color: rgb(240, 240, 240);
+}
+
+.history {
+  width: 100%;
+}
+
+table {
+  width: 100%;
+}
+
+th,
+td {
+  text-align: center;
+}

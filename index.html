@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <main>
+      <h1>Recharge Card Generator</h1>
+
+      <div class="logo">
+        <button onclick="selectProvider('mtn')">
+          <img src="mtnlogo.jpg" alt="" />
+        </button>
+        <button onclick="selectProvider('airtel')">
+          <img src="airtel.png" alt="" />
+        </button>
+        <button onclick="selectProvider('glo')">
+          <img src="Globacom.jpg" alt="" />
+        </button>
+        <button onclick="selectProvider('9mobile')">
+          <img src="9mobile.png" alt="" />
+        </button>
+      </div>
+
+      <div class="balance">
+        <span>Balance: N1000</span>
+        <span>Service</span>
+      </div>
+
+      <div class="amount">
+        <button onclick="selectAmount('50')">50.00</button>
+        <button onclick="selectAmount('100')">100.00</button>
+        <button onclick="selectAmount('200')">200.00</button>
+        <button onclick="selectAmount('500')">500.00</button>
+        <button onclick="selectAmount('1000')">1000.00</button>
+        <button onclick="selectAmount('2000')">2000.00</button>
+      </div>
+
+      <div class="cardArea">
+        <input type="number" id="cardDisplay" />
+        <input type="number" id="loadCard" />
+      </div>
+
+      <div class="classBtn">
+        <button onclick="generatePin()">Generate card</button>
+        <button onclick="loadPin()">Load Card</button>
+      </div>
+
+      <div class="classCode">
+        <!-- <p>123456789234</p>
+        <p>This is your code for N1000 AIRTEL card</p> -->
+      </div>
+
+      <div class="loadedCards">
+        <button>All Cards</button>
+        <button>Used Cards</button>
+        <button>Unused Cards</button>
+      </div>
+
+      <div class="history">
+        <table>
+          <thead>
+            <tr>
+              <th>S/N</th>
+              <th>Provider</th>
+              <th>Amount</th>
+              <th>Used</th>
+              <th>Pin</th>
+            </tr>
+          </thead>
+          <tbody class="tableBody"></tbody>
+        </table>
+      </div>
+    </main>
+  </body>
+  <script src="index.js"></script>
+</html>
